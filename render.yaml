@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: local-ai-cloud-one
+    runtime: python
+    region: oregon
+    plan: free
+    buildCommand: ""
+    startCommand: "python cloud_deploy/cloud_server.py"
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12"
+      - key: LEMONSQUEEZY_SECRET
+        sync: false
+      - key: PUBLIC_BASE
+        sync: false
+      - key: CLOUD_API_KEYS
+        sync: false
