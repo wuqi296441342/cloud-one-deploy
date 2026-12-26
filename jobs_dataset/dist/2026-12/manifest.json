@@ -1,0 +1,22 @@
+{
+  "product": "TechJobs Feed",
+  "month": "2026-12",
+  "schema_version": 1,
+  "rows": 1520,
+  "companies": 16,
+  "sources": 7,
+  "added": 0,
+  "removed": 0,
+  "fetched_at": 1798309780.367293,
+  "generated_at": "2026-12-27T02:29:44",
+  "zip_bytes": 137426,
+  "zip_sha256": "0e164c8c6a952e97696f3553327f9310e3782744d3cf7a3d1173e560e02ca3e7",
+  "files": [
+    "jobs.csv",
+    "jobs.jsonl",
+    "changelog.jsonl",
+    "report.md",
+    "SCHEMA.md",
+    "techjobs_feed_2026-12.zip"
+  ]
+}
