@@ -1,0 +1,19 @@
+{
+  "webhook_secret": "",
+  "download_base": "http://127.0.0.1:18770",
+  "token_ttl_hours": 72,
+  "plans": {
+    "monthly": {
+      "months": 1,
+      "price_usd": 19
+    },
+    "annual": {
+      "months": 12,
+      "price_usd": 99
+    },
+    "team": {
+      "months": 12,
+      "price_usd": 299
+    }
+  }
+}
