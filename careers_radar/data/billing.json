@@ -1,0 +1,19 @@
+{
+  "webhook_secret": "",
+  "variants": {
+    "123456": 10000
+  },
+  "pricing": [
+    {
+      "name": "Pro 月付",
+      "price": "$19/mo",
+      "quota": 10000
+    },
+    {
+      "name": "Team 月付",
+      "price": "$79/mo",
+      "quota": 50000
+    }
+  ],
+  "checkout_url": ""
+}
